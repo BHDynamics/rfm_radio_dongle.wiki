@@ -1,5 +1,6 @@
 Having already seen an overview of the device, this section aims to provide you with a more detailed guide of how to get started with DynaLoRa-USB.
-Package Contents
+
+### Package Contents
 
 You’ll get the assembled DynaLoRa-USB, a 2.54 mm 7-pin header in case you want to solder it to have an external interface, and a monopole antenna of the selected frequency.
 
