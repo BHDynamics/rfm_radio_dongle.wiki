@@ -90,7 +90,7 @@ Please note that if you upload an Arduino sketch, the CircuitPython image will b
    </td>
    <td>PA30
    </td>
-   <td>SWDIO
+   <td>SWCLK
    </td>
   </tr>
   <tr>
@@ -100,7 +100,7 @@ Please note that if you upload an Arduino sketch, the CircuitPython image will b
    </td>
    <td>PA31
    </td>
-   <td>SWCLK
+   <td>SWDIO
    </td>
   </tr>
   <tr>
